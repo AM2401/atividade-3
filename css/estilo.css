@@ -1,0 +1,22 @@
+header {background-color: chocolate;}
+h1 {background-color: blanchedalmond;}
+body {background-color: burlywood;}
+header {background-color: beige;}
+main {background-color: rgb(240, 245, 243);
+
+}
+footer { background-color: coral;}
+* { margin: 0; 
+    padding: 0; 
+    }
+header ol{ height: 50px;}
+
+header li { display: inline-block;
+height: 100%;}
+
+nav {text-align:  center;
+width: 90%; height:  100px;}
+
+nav {padding: auto;
+}
+
